@@ -27,7 +27,7 @@ export default async function ResponsesPage({ params }: Props) {
 
   const { data: responses } = await supabase
     .from("responses")
-    .select("id, created_at, data")
+    .select("id, created_at, data, insights(extracted, sentiment, model)")
     .eq("form_id", formId)
     .order("created_at", { ascending: false });
 
@@ -86,6 +86,11 @@ export default async function ResponsesPage({ params }: Props) {
             id: string;
             created_at: string;
             data: Record<string, unknown>;
+            insights: Array<{
+              extracted: Record<string, string> | null;
+              sentiment: string | null;
+              model: string | null;
+            }>;
           }>
         }
       />

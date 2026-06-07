@@ -1,0 +1,21 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - button "Toggle theme" [ref=e4]:
+        - img
+        - generic [ref=e5]: Toggle theme
+    - main [ref=e6]:
+      - generic [ref=e7]:
+        - heading "Untitled form" [level=1] [ref=e9]
+        - generic [ref=e11]:
+          - generic [ref=e13]:
+            - generic [ref=e14]: What's your name?
+            - textbox "Your answer…" [ref=e15]
+          - generic [ref=e17]:
+            - generic [ref=e18]: Tell us about yourself
+            - textbox "Your answer…" [ref=e19]
+        - button "Submit" [ref=e21]
+    - contentinfo [ref=e22]:
+      - paragraph [ref=e23]: Powered by FormFlow
+  - button "Open Next.js Dev Tools" [ref=e29] [cursor=pointer]:
+    - img [ref=e30]

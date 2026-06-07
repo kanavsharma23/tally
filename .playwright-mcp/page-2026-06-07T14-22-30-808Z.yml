@@ -1,0 +1,67 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "F FormFlow" [ref=e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=e6]: F
+          - generic [ref=e7]: FormFlow
+        - generic [ref=e8]:
+          - generic [ref=e9]: sharmakanav2304@gmail.com
+          - button "Toggle theme" [ref=e10]:
+            - img
+            - generic [ref=e11]: Toggle theme
+          - button "Sign out" [ref=e12]:
+            - img
+            - text: Sign out
+    - main [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - link "Dashboard" [ref=e16] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e17]
+            - text: Dashboard
+          - generic [ref=e19]: /
+          - link "Untitled form" [ref=e20] [cursor=pointer]:
+            - /url: /builder/34fb7190-49e8-49d8-a2a7-3fde586caa3d
+            - img [ref=e21]
+            - text: Untitled form
+          - generic [ref=e24]: /
+          - generic [ref=e25]: Analytics
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - paragraph [ref=e28]: Analytics
+            - heading "Untitled form" [level=1] [ref=e29]
+          - generic [ref=e30]:
+            - button "Export CSV" [ref=e31]:
+              - img [ref=e32]
+              - text: Export CSV
+            - link "Responses" [ref=e35] [cursor=pointer]:
+              - /url: /dashboard/forms/34fb7190-49e8-49d8-a2a7-3fde586caa3d/responses
+              - img [ref=e36]
+              - text: Responses
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - paragraph [ref=e42]: Total responses
+            - paragraph [ref=e43]: "3"
+          - generic [ref=e44]:
+            - paragraph [ref=e45]: Positive sentiment
+            - paragraph [ref=e46]: 0%
+          - generic [ref=e47]:
+            - paragraph [ref=e48]: Insights ready
+            - paragraph [ref=e49]: 0/3
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - img [ref=e53]
+              - heading "AI Analysis" [level=2] [ref=e56]
+            - paragraph [ref=e81]:
+              - img [ref=e82]
+              - text: Generating… refresh in a moment
+          - generic [ref=e65]:
+            - img [ref=e66]
+            - heading "Analysis not generated yet" [level=3] [ref=e69]
+            - paragraph [ref=e70]: Click "Generate analysis" to run a deep AI analysis across all responses — themes, sentiment, cross-segmentation, and follow-up suggestions.
+  - button "Open Next.js Dev Tools" [ref=e76] [cursor=pointer]:
+    - img [ref=e77]
+  - alert [ref=e80]

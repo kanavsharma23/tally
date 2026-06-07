@@ -26,14 +26,23 @@ function FormCard({ form }: { form: FormRow }) {
         />
         <div className="flex items-center gap-1">
           {form.status === "published" && (
-            <Link
-              href={`/dashboard/forms/${form.id}/responses`}
-              className="flex items-center gap-1 rounded-md px-2 py-1 text-[12px] text-muted-foreground transition-colors hover:bg-accent/10 hover:text-foreground"
-              title="View responses"
-            >
-              <BarChart2 className="size-3.5" strokeWidth={1.5} />
-              Responses
-            </Link>
+            <>
+              <Link
+                href={`/dashboard/forms/${form.id}/responses`}
+                className="flex items-center gap-1 rounded-md px-2 py-1 text-[12px] text-muted-foreground transition-colors hover:bg-accent/10 hover:text-foreground"
+                title="View responses"
+              >
+                <BarChart2 className="size-3.5" strokeWidth={1.5} />
+                Responses
+              </Link>
+              <Link
+                href={`/dashboard/forms/${form.id}/analytics`}
+                className="flex items-center gap-1 rounded-md px-2 py-1 text-[12px] text-muted-foreground transition-colors hover:bg-accent/10 hover:text-foreground"
+                title="Analytics"
+              >
+                Analytics
+              </Link>
+            </>
           )}
           <Link
             href={`/builder/${form.id}`}

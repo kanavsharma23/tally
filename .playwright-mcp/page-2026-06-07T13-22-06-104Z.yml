@@ -1,0 +1,39 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "F FormFlow" [ref=e5] [cursor=pointer]:
+        - /url: /dashboard
+        - generic [ref=e6]: F
+        - generic [ref=e7]: FormFlow
+      - generic [ref=e8]:
+        - generic [ref=e9]: sharmakanav2304@gmail.com
+        - button "Toggle theme" [ref=e10]:
+          - img
+          - generic [ref=e11]: Toggle theme
+        - button "Sign out" [ref=e12]:
+          - img
+          - text: Sign out
+  - main [ref=e13]:
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - heading "Your forms" [level=1] [ref=e16]
+        - button "New form" [ref=e17]:
+          - img
+          - text: New form
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - img [ref=e21]
+          - generic [ref=e24]:
+            - link "Responses" [ref=e25] [cursor=pointer]:
+              - /url: /dashboard/forms/34fb7190-49e8-49d8-a2a7-3fde586caa3d/responses
+              - img [ref=e26]
+              - text: Responses
+            - link [ref=e27] [cursor=pointer]:
+              - /url: /builder/34fb7190-49e8-49d8-a2a7-3fde586caa3d
+              - img [ref=e28]
+        - link "Untitled form published Jun 7, 2026" [ref=e30] [cursor=pointer]:
+          - /url: /builder/34fb7190-49e8-49d8-a2a7-3fde586caa3d
+          - paragraph [ref=e31]: Untitled form
+          - generic [ref=e32]:
+            - generic [ref=e33]: published
+            - generic [ref=e34]: Jun 7, 2026

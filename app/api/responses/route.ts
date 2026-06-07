@@ -2,6 +2,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { NextResponse } from "next/server";
 import { submissionRequestSchema, buildSubmissionSchema } from "@/lib/schema";
 import type { BlockType } from "@/types/database";
+import { inngest } from "@/inngest/client";
 
 export async function POST(request: Request) {
   try {
@@ -83,6 +84,18 @@ export async function POST(request: Request) {
     if (insertErr) {
       return NextResponse.json({ error: insertErr.message }, { status: 500 });
     }
+
+    // Fire-and-forget: background worker handles all slow/LLM work independently
+    void inngest
+      .send({
+        name: "response.created",
+        data: {
+          response_id: response.id,
+          form_id: formId,
+          form_version: formVersion,
+        },
+      })
+      .catch((err) => console.error("[inngest] send failed:", err));
 
     return NextResponse.json({ id: response.id }, { status: 201 });
   } catch (err) {

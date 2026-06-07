@@ -8,10 +8,17 @@ interface Block {
   type: string;
 }
 
+interface Insight {
+  extracted: Record<string, string> | null;
+  sentiment: string | null;
+  model: string | null;
+}
+
 interface ResponseRow {
   id: string;
   created_at: string;
   data: Record<string, unknown>;
+  insights: Insight[];
 }
 
 interface ResponsesTableProps {
@@ -23,6 +30,49 @@ function cellValue(val: unknown): string {
   if (val === null || val === undefined || val === "") return "—";
   if (Array.isArray(val)) return val.join(", ");
   return String(val);
+}
+
+const SENTIMENT_STYLES: Record<string, string> = {
+  positive: "bg-[var(--accent-tint)] text-[var(--accent)]",
+  neutral:  "bg-[var(--surface-2)] text-[var(--muted)]",
+  negative: "bg-red-50 text-[var(--danger)] dark:bg-red-950/20",
+};
+
+function SentimentBadge({ sentiment }: { sentiment: string | null }) {
+  const s = sentiment ?? "neutral";
+  return (
+    <span
+      className={`inline-flex items-center rounded-full px-2 py-0.5 font-mono text-[11px] font-medium ${
+        SENTIMENT_STYLES[s] ?? SENTIMENT_STYLES.neutral
+      }`}
+    >
+      {s}
+    </span>
+  );
+}
+
+function InsightCell({ insight }: { insight: Insight | undefined }) {
+  if (!insight) {
+    return (
+      <span className="animate-pulse font-mono text-[12px] text-[var(--faint)]">
+        analyzing…
+      </span>
+    );
+  }
+
+  const fields = Object.entries(insight.extracted ?? {}).slice(0, 4);
+
+  return (
+    <div className="flex flex-col gap-1.5">
+      <SentimentBadge sentiment={insight.sentiment} />
+      {fields.map(([key, val]) => (
+        <p key={key} className="max-w-[220px] truncate text-[12px] leading-snug text-[var(--muted)]">
+          <span className="font-mono text-[var(--faint)]">{key}:</span>{" "}
+          {val}
+        </p>
+      ))}
+    </div>
+  );
 }
 
 export function ResponsesTable({ blocks, responses }: ResponsesTableProps) {
@@ -61,6 +111,9 @@ export function ResponsesTable({ blocks, responses }: ResponsesTableProps) {
                 {block.label || block.id}
               </th>
             ))}
+            <th className="whitespace-nowrap px-4 py-3 text-left font-mono text-[11px] uppercase tracking-wider text-[var(--accent)]">
+              AI Insight
+            </th>
           </tr>
         </thead>
         <tbody>
@@ -72,6 +125,8 @@ export function ResponsesTable({ blocks, responses }: ResponsesTableProps) {
               minute: "2-digit",
             });
             const isEven = idx % 2 === 0;
+            const insight = row.insights?.[0];
+
             return (
               <tr
                 key={row.id}
@@ -94,6 +149,9 @@ export function ResponsesTable({ blocks, responses }: ResponsesTableProps) {
                     {cellValue(row.data[block.id])}
                   </td>
                 ))}
+                <td className="px-4 py-3 align-top">
+                  <InsightCell insight={insight} />
+                </td>
               </tr>
             );
           })}
