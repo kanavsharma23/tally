@@ -1,0 +1,61 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "F FormFlow" [ref=e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=e6]: F
+          - generic [ref=e7]: FormFlow
+        - generic [ref=e8]:
+          - generic [ref=e9]: sharmakanav2304@gmail.com
+          - button "Toggle theme" [ref=e10]:
+            - img
+            - generic [ref=e11]: Toggle theme
+          - button "Sign out" [ref=e12]:
+            - img
+            - text: Sign out
+    - main [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e16]:
+          - generic [ref=e17]:
+            - link "Dashboard" [ref=e18] [cursor=pointer]:
+              - /url: /dashboard
+              - img
+              - text: Dashboard
+            - generic [ref=e19]: "|"
+            - generic [ref=e20]: Untitled form
+          - generic [ref=e21]:
+            - link "Edit form" [ref=e22] [cursor=pointer]:
+              - /url: /builder/34fb7190-49e8-49d8-a2a7-3fde586caa3d
+              - img
+              - text: Edit form
+            - button "Toggle theme" [ref=e23]:
+              - img
+              - generic [ref=e24]: Toggle theme
+            - button "Sign out" [ref=e25]:
+              - img
+              - text: Sign out
+        - main [ref=e26]:
+          - generic [ref=e27]:
+            - generic [ref=e28]:
+              - paragraph [ref=e29]: Responses
+              - heading "Untitled form" [level=1] [ref=e30]
+            - generic [ref=e31]:
+              - generic [ref=e32]: 1 response
+              - link "Public link ↗" [ref=e33] [cursor=pointer]:
+                - /url: /f/34fb7190-49e8-49d8-a2a7-3fde586caa3d
+          - table [ref=e35]:
+            - rowgroup [ref=e36]:
+              - row "# Submitted What's your name? Tell us about yourself" [ref=e37]:
+                - columnheader "#" [ref=e38]
+                - columnheader "Submitted" [ref=e39]
+                - columnheader "What's your name?" [ref=e40]
+                - columnheader "Tell us about yourself" [ref=e41]
+            - rowgroup [ref=e42]:
+              - row "1 Jun 7, 5:54 PM Test Respondent I am testing the FormFlow public form submission end-to-end." [ref=e43]:
+                - cell "1" [ref=e44]
+                - cell "Jun 7, 5:54 PM" [ref=e45]
+                - cell "Test Respondent" [ref=e46]
+                - cell "I am testing the FormFlow public form submission end-to-end." [ref=e47]
+  - button "Open Next.js Dev Tools" [ref=e53] [cursor=pointer]:
+    - img [ref=e54]

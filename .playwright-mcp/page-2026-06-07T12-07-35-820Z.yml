@@ -1,0 +1,45 @@
+- generic [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e25] [cursor=pointer]:
+    - img [ref=e26]
+  - alert [ref=e29]
+  - generic [ref=e75]:
+    - banner [ref=e76]:
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - link "Dashboard" [ref=e79] [cursor=pointer]:
+            - /url: /dashboard
+            - img
+            - text: Dashboard
+          - generic [ref=e80]: "|"
+          - generic [ref=e81]: Untitled form
+        - generic [ref=e82]:
+          - button "Publish" [ref=e83]:
+            - img
+            - text: Publish
+          - button "Toggle theme" [ref=e84]:
+            - img
+            - generic [ref=e85]: Toggle theme
+          - button "Sign out" [ref=e86]:
+            - img
+            - text: Sign out
+    - generic [ref=e89]:
+      - textbox "Untitled form" [ref=e90]
+      - generic [ref=e92]:
+        - generic [ref=e94]:
+          - generic [ref=e162]:
+            - button "Drag to reorder" [ref=e163]:
+              - img [ref=e164]
+            - generic [ref=e171]:
+              - generic [ref=e172]:
+                - generic [ref=e173]:
+                  - img [ref=e174]
+                  - text: Short answer
+                - generic [ref=e176]:
+                  - generic [ref=e177] [cursor=pointer]:
+                    - checkbox "Required" [ref=e178]
+                    - text: Required
+                  - button "Delete question" [ref=e179]:
+                    - img [ref=e180]
+              - textbox "Question label…" [active] [ref=e183]
+          - paragraph [ref=e95]
+        - status [ref=e96]

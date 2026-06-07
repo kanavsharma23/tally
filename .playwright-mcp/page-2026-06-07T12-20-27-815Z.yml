@@ -1,0 +1,24 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Dashboard" [ref=e6] [cursor=pointer]:
+            - /url: /dashboard
+            - img
+            - text: Dashboard
+          - generic [ref=e7]: "|"
+          - generic [ref=e8]: Untitled form
+        - generic [ref=e9]:
+          - button "Publish" [ref=e10]:
+            - img
+            - text: Publish
+          - button "Toggle theme" [ref=e11]:
+            - img
+            - generic [ref=e12]: Toggle theme
+          - button "Sign out" [ref=e13]:
+            - img
+            - text: Sign out
+    - textbox "Untitled form" [ref=e17]
+  - button "Open Next.js Dev Tools" [ref=e24] [cursor=pointer]:
+    - img [ref=e25]

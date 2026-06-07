@@ -1,0 +1,64 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Dashboard" [ref=e6] [cursor=pointer]:
+            - /url: /dashboard
+            - img
+            - text: Dashboard
+          - generic [ref=e7]: "|"
+          - generic [ref=e8]: Untitled form
+        - generic [ref=e9]:
+          - generic [ref=e85]:
+            - button "Copy link" [ref=e86]:
+              - img [ref=e87]
+              - text: Copy link
+            - generic [ref=e90]:
+              - img [ref=e91]
+              - text: Published
+          - button "Toggle theme" [ref=e11]:
+            - img
+            - generic [ref=e12]: Toggle theme
+          - button "Sign out" [ref=e13]:
+            - img
+            - text: Sign out
+    - generic [ref=e16]:
+      - textbox "Untitled form" [ref=e17]
+      - generic [ref=e28]:
+        - generic [ref=e30]:
+          - generic [ref=e33]:
+            - button "Drag to reorder" [ref=e34]:
+              - img [ref=e35]
+            - generic [ref=e42]:
+              - generic [ref=e43]:
+                - generic [ref=e44]:
+                  - img [ref=e45]
+                  - text: Short answer
+                - generic [ref=e47]:
+                  - generic [ref=e48] [cursor=pointer]:
+                    - checkbox "Required" [ref=e49]
+                    - text: Required
+                  - button "Delete question" [ref=e50]:
+                    - img [ref=e51]
+              - textbox "Question label…" [ref=e54]: What's your name?
+          - generic [ref=e59]:
+            - button "Drag to reorder" [ref=e60]:
+              - img [ref=e61]
+            - generic [ref=e68]:
+              - generic [ref=e69]:
+                - generic [ref=e70]:
+                  - img [ref=e71]
+                  - text: Long answer
+                - generic [ref=e72]:
+                  - generic [ref=e73] [cursor=pointer]:
+                    - checkbox "Required" [ref=e74]
+                    - text: Required
+                  - button "Delete question" [ref=e75]:
+                    - img [ref=e76]
+              - textbox "Question label…" [ref=e79]: Tell us about yourself
+          - paragraph [ref=e82]
+        - status [ref=e83]
+  - button "Open Next.js Dev Tools" [ref=e24] [cursor=pointer]:
+    - img [ref=e25]
+  - alert [ref=e84]

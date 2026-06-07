@@ -1,0 +1,193 @@
+@import "tailwindcss";
+
+/* Class-based dark mode — next-themes toggles class="dark" on <html>. */
+@custom-variant dark (&:is(.dark *));
+
+/*
+  FormFlow design tokens — "Quiet Editorial Precision" (see design-system skill).
+  Design-system token  →  shadcn semantic token
+    --bg               →  --background
+    --surface          →  --card / --popover (+ --surface extra)
+    --surface-2        →  --secondary / --muted (+ --surface-2 extra)
+    --ink              →  --foreground
+    --muted (text)     →  --muted-foreground
+    --faint            →  --faint (extra)
+    --border           →  --border / --input
+    --accent (emerald) →  --primary / --ring
+    --accent-tint      →  --accent (subtle hover / active surfaces)
+    --danger           →  --destructive
+    --c1..c5           →  --chart-1..5
+*/
+:root {
+  --background: #fbfaf7;
+  --foreground: #1a1a17;
+  --card: #ffffff;
+  --card-foreground: #1a1a17;
+  --popover: #ffffff;
+  --popover-foreground: #1a1a17;
+  --primary: #0e7c57;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f2ec;
+  --secondary-foreground: #1a1a17;
+  --muted: #f4f2ec;
+  --muted-foreground: #6b6a63;
+  --accent: #e7f3ee;
+  --accent-foreground: #0e7c57;
+  --destructive: #c0463b;
+  --destructive-foreground: #ffffff;
+  --border: #e7e4dc;
+  --input: #e7e4dc;
+  --ring: #0e7c57;
+
+  --chart-1: #0e7c57;
+  --chart-2: #c8843c;
+  --chart-3: #3b6fb0;
+  --chart-4: #9c5ba6;
+  --chart-5: #b7553e;
+
+  /* Brand extras (design-system tokens beyond shadcn's set) */
+  --surface: #ffffff;
+  --surface-2: #f4f2ec;
+  --faint: #9a988e;
+  --brand-hover: #0a6446;
+  --warning: #b7791f;
+
+  --radius: 0.625rem; /* 10px cards; 8px buttons/inputs derive from this */
+}
+
+.dark {
+  --background: #0e0e0c;
+  --foreground: #f2f0e9;
+  --card: #171714;
+  --card-foreground: #f2f0e9;
+  --popover: #171714;
+  --popover-foreground: #f2f0e9;
+  --primary: #2fb585;
+  --primary-foreground: #06130e;
+  --secondary: #201f1a;
+  --secondary-foreground: #f2f0e9;
+  --muted: #201f1a;
+  --muted-foreground: #9a988e;
+  --accent: #11271f;
+  --accent-foreground: #2fb585;
+  --destructive: #e0695e;
+  --destructive-foreground: #0e0e0c;
+  --border: #2a2922;
+  --input: #2a2922;
+  --ring: #2fb585;
+
+  --chart-1: #2fb585;
+  --chart-2: #d9a05b;
+  --chart-3: #5e8fd0;
+  --chart-4: #b47bbd;
+  --chart-5: #d17760;
+
+  --surface: #171714;
+  --surface-2: #201f1a;
+  --faint: #6b6a63;
+  --brand-hover: #46c99a;
+  --warning: #d6a23e;
+}
+
+@theme inline {
+  /* Fonts — next/font sets these CSS vars on <html> (see app/layout.tsx). */
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+
+  /* Radius scale */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Colors → Tailwind utilities */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* Brand extras */
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-faint: var(--faint);
+  --color-warning: var(--warning);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    font-optical-sizing: auto;
+  }
+}
+
+/* One orchestrated page-load reveal (design-system motion guidance). */
+@utility ff-rise {
+  animation: ff-rise 500ms ease-out both;
+}
+@keyframes ff-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── TipTap editor ─────────────────────────────────────────────────────── */
+.ProseMirror {
+  outline: none;
+}
+
+/* Placeholder (Placeholder extension injects data-placeholder on empty first child) */
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  color: var(--faint);
+  pointer-events: none;
+  float: left;
+  height: 0;
+}
+
+/* Block paragraph spacing */
+.ProseMirror p {
+  margin: 0 0 0.25rem 0;
+  line-height: 1.75;
+}
+
+/* ── Always respect reduced-motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

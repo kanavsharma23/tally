@@ -1,0 +1,53 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "F FormFlow" [ref=e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=e6]: F
+          - generic [ref=e7]: FormFlow
+        - generic [ref=e8]:
+          - generic [ref=e9]: sharmakanav2304@gmail.com
+          - button "Toggle theme" [ref=e10]:
+            - img
+            - generic [ref=e11]: Toggle theme
+          - button "Sign out" [ref=e12]:
+            - img
+            - text: Sign out
+    - main [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - link "Dashboard" [ref=e16] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e17]
+            - text: Dashboard
+          - generic [ref=e19]: /
+          - link "Untitled form" [ref=e20] [cursor=pointer]:
+            - /url: /builder/34fb7190-49e8-49d8-a2a7-3fde586caa3d
+            - img [ref=e21]
+            - text: Untitled form
+          - generic [ref=e24]: /
+          - generic [ref=e25]: Responses
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - paragraph [ref=e28]: Responses
+            - heading "Untitled form" [level=1] [ref=e29]
+          - generic [ref=e30]:
+            - generic [ref=e31]: 1 response
+            - link "Public link ↗" [ref=e32] [cursor=pointer]:
+              - /url: /f/34fb7190-49e8-49d8-a2a7-3fde586caa3d
+        - table [ref=e34]:
+          - rowgroup [ref=e35]:
+            - row "# Submitted What's your name? Tell us about yourself" [ref=e36]:
+              - columnheader "#" [ref=e37]
+              - columnheader "Submitted" [ref=e38]
+              - columnheader "What's your name?" [ref=e39]
+              - columnheader "Tell us about yourself" [ref=e40]
+          - rowgroup [ref=e41]:
+            - row "1 Jun 7, 5:54 PM Test Respondent I am testing the FormFlow public form submission end-to-end." [ref=e42]:
+              - cell "1" [ref=e43]
+              - cell "Jun 7, 5:54 PM" [ref=e44]
+              - cell "Test Respondent" [ref=e45]
+              - cell "I am testing the FormFlow public form submission end-to-end." [ref=e46]
+  - button "Open Next.js Dev Tools" [ref=e52] [cursor=pointer]:
+    - img [ref=e53]

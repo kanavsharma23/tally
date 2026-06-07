@@ -1,0 +1,90 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e159]:
+      - navigation [ref=e161]:
+        - link "Supabase Logo" [ref=e164] [cursor=pointer]:
+          - /url: https://supabase.com
+          - img "Supabase Logo" [ref=e165]
+        - link "Documentation" [ref=e167] [cursor=pointer]:
+          - /url: https://supabase.com/docs
+          - img [ref=e169]
+          - generic [ref=e172]: Documentation
+      - main [ref=e174]:
+        - generic [ref=e175]:
+          - generic [ref=e176]:
+            - heading "Welcome back" [level=1] [ref=e177]
+            - heading "Sign in to your account" [level=2] [ref=e178]
+          - generic [ref=e179]:
+            - button "Continue with GitHub" [ref=e182] [cursor=pointer]:
+              - img [ref=e184]
+              - generic [ref=e187]: Continue with GitHub
+            - link "Continue with SSO" [ref=e190] [cursor=pointer]:
+              - /url: /dashboard/sign-in-sso?returnTo=%2Fproject%2Fnrjgxghkuwybsfsmxwxy%2Fsql%2Fnew
+              - img [ref=e192]
+              - generic [ref=e195]: Continue with SSO
+            - generic [ref=e200]: or
+            - generic [ref=e201]:
+              - generic [ref=e203]:
+                - generic [ref=e239]: Email
+                - textbox "Email" [disabled] [ref=e209]:
+                  - /placeholder: you@example.com
+                  - text: sharmakanav2304@gmail.com
+              - generic [ref=e210]:
+                - generic [ref=e212]:
+                  - generic [ref=e240]: Password
+                  - generic [ref=e218]:
+                    - textbox "Password" [disabled] [ref=e219]:
+                      - /placeholder: ••••••••
+                      - text: Kanav2304$
+                    - button "Show password" [disabled]:
+                      - generic:
+                        - img
+                - link "Forgot password?" [ref=e225] [cursor=pointer]:
+                  - /url: /dashboard/forgot-password?returnTo=%2Fproject%2Fnrjgxghkuwybsfsmxwxy%2Fsql%2Fnew
+              - generic [ref=e227]:
+                - button "Sign in" [disabled]:
+                  - generic:
+                    - img
+                  - generic: Sign in
+          - generic [ref=e231]:
+            - text: Don’t have an account?
+            - link "Sign up" [ref=e232] [cursor=pointer]:
+              - /url: /dashboard/sign-up?returnTo=%2Fproject%2Fnrjgxghkuwybsfsmxwxy%2Fsql%2Fnew
+        - paragraph [ref=e234]:
+          - text: By continuing, you agree to Supabase’s
+          - link "Terms of Service" [ref=e235] [cursor=pointer]:
+            - /url: https://supabase.com/terms
+          - text: and
+          - link "Privacy Policy" [ref=e236] [cursor=pointer]:
+            - /url: https://supabase.com/privacy
+          - text: ", and to receive periodic emails with updates."
+    - region "Notifications alt+T":
+      - list:
+        - status [ref=e241]:
+          - button "Close toast" [ref=e242]:
+            - img [ref=e243]
+          - generic [ref=e262]: Signing in...
+  - alert [ref=e155]: Supabase
+  - iframe [active] [ref=e265]:
+    - generic [ref=f1e2]:
+      - generic [ref=f1e5]:
+        - generic [ref=f1e8]:
+          - heading "Choose the one that does not follow the circular sequence" [level=2] [ref=f1e9]
+          - paragraph
+        - 'img "Image-based CAPTCHA challenge. Please use the ''Accessibility: Retrieve Cookie'' or ''Accessibility: Text Challenge'' options if available in the challenge menu." [ref=f1e11]'
+      - generic [ref=f1e12]:
+        - alert [ref=f1e13]:
+          - generic [ref=f1e14]: Please try again. ⚠️
+        - button "Skip Challenge, page 1 of 2" [ref=f1e21] [cursor=pointer]:
+          - generic: Skip
+      - generic [ref=f1e22]:
+        - button "EN - English, Select a language" [ref=f1e24] [cursor=pointer]:
+          - generic [ref=f1e25]: EN
+        - button "About hCaptcha & Accessibility Options" [active] [ref=f1e26] [cursor=pointer]:
+          - img [ref=f1e28]
+          - img [ref=f1e33]
+        - button "Refresh Challenge." [ref=f1e37] [cursor=pointer]:
+          - img [ref=f1e39]
+          - img [ref=f1e43]
+        - button "hCaptcha logo, opens new window with more information" [ref=f1e46] [cursor=pointer]:
+          - img [ref=f1e49]
